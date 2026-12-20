@@ -1,4 +1,5 @@
 /target
+/.fork-watch/
 __pycache__/
 
 # Local maturin builds (`maturin develop`) write the native module here.
